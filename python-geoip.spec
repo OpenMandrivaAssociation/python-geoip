@@ -5,9 +5,9 @@ Summary: Python bindings for the GeoIP library
 
 Name: python-geoip
 Version:	1.3.2
-Release:	1
+Release:	2
 Source0:	https://files.pythonhosted.org/packages/f2/7b/a463b7c3df8ef4b9c92906da29ddc9e464d4045f00c475ad31cdb9a97aae/GeoIP-1.3.2.tar.gz
-URL: https://www.maxmind.com/app/python
+URL: https://dev.maxmind.com/geoip/
 License: BSD-like
 Group: Development/Python
 BuildRequires:  python-devel
